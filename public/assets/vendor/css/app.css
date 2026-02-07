@@ -1,0 +1,461 @@
+
+    /* ===============================
+    BASE SIDEBAR
+    ================================ */
+    #layout-menu {
+        background-color: #003f88 !important;
+    }
+    
+
+    /* text normal */
+    #layout-menu .menu-link {
+        color: #eaf1ff !important;
+    }
+
+    /* icon normal */
+    #layout-menu .menu-icon {
+        color: #ffd24d !important;
+    }
+
+    /* header */
+    #layout-menu .menu-header-text,
+    #layout-menu .app-brand-text {
+        color: #ffd24d !important;
+        font-weight: 700;
+    }
+
+    /* ===============================
+    HOVER
+    ================================ */
+    #layout-menu .menu-link:hover {
+        background: rgba(255,255,255,0.1) !important;
+    }
+
+    /* ===============================
+    ACTIVE (BIRU TERANG)
+    ================================ */
+    #layout-menu .menu-item.active > .menu-link,
+    #layout-menu .menu-item.open > .menu-link,
+    #layout-menu .menu-link.active {
+        background: #1e6fd9 !important; /* biru terang */
+        color: #ffffff !important;
+        font-weight: 700;
+        border-radius: 6px; /* biar soft */
+    }
+
+    /* text active */
+    #layout-menu .menu-item.active > .menu-link div,
+    #layout-menu .menu-link.active div {
+        color: #ffffff !important;
+    }
+
+    /* icon active */
+    #layout-menu .menu-item.active > .menu-link i,
+    #layout-menu .menu-item.active > .menu-link .menu-icon,
+    #layout-menu .menu-link.active i {
+        color: #ffd24d !important;
+    }
+
+    /* ===============================
+    STRIP KIRI KUNING (KELAS)
+    ================================ */
+    #layout-menu .menu-item.active > .menu-link {
+        position: relative;
+        overflow: hidden;
+    }
+
+    #layout-menu .menu-item.active > .menu-link::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 8%;
+        width: 5px;
+        height: 84%;
+        background: #ffd24d; /* kuning */
+        border-radius: 4px;
+    }
+
+    #layout-menu .menu-link {
+        transition: all 0.25s ease;
+    }
+
+    #layout-menu .menu-item.active > .menu-link::before {
+        transition: height 0.25s ease;
+    }
+
+    /* ================= SIDEBAR ================= */
+.layout-menu {
+    border-right: 1px solid #e5e7eb;
+}
+
+/* BRAND */
+/* ================= BRAND LOGO PUPR ================= */
+.app-brand-logo img {
+    height: 42px;
+    width: auto;
+    object-fit: contain;
+}
+
+.app-brand {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.app-brand small {
+    font-size: 11px;
+    line-height: 1.2;
+}
+
+.app-brand-text {
+    line-height: 1.1;
+}
+
+/* HEADER */
+.menu-header {
+    margin-top: 12px;
+    padding-left: 20px;
+}
+
+.menu-header-text {
+    font-size: 11px;
+    font-weight: 600;
+    color: #9ca3af;
+    letter-spacing: .04em;
+}
+
+/* MENU ITEM */
+.menu-inner .menu-item {
+    margin: 4px 10px;
+}
+
+.menu-link {
+    border-radius: 12px;
+    padding: 10px 14px;
+    transition: all .2s ease;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* ICON */
+.menu-icon {
+    font-size: 20px;
+}
+
+/* HOVER */
+.menu-link:hover {
+    background: #f1f5f9;
+}
+
+/* ACTIVE */
+.menu-item.active > .menu-link {
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    color: #fff !important;
+    box-shadow: 0 8px 20px rgba(59,130,246,.3);
+}
+
+.menu-item.active .menu-icon {
+    color: #fff;
+}
+
+/* ================= SIDEBAR BRAND CAPSULE ================= */
+/* ================= SIDEBAR BRAND ================= */
+.sidebar-brand {
+    position: relative;
+    background: #f4b000;
+
+    margin: 16px 10px 12px -12px;
+    padding: 14px 18px 14px 26px;
+
+    border-radius: 0 40px 40px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    box-shadow: 5px 10px 22px rgba(0, 0, 0, 0.322);
+    overflow: hidden;
+
+    transition: 
+        transform .25s ease,
+        box-shadow .25s ease;
+}
+
+/* STRIP BIRU */
+.sidebar-brand::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 10px;
+    height: 100%;
+    background: #003f88;
+}
+
+/* LOGO */
+.sidebar-brand img {
+    height: 42px;
+    margin: 0 0 0 -10px;
+}
+
+/* TEXT */
+.sidebar-brand strong {
+    font-size: 15px;
+    margin: 0 0 0 -10px;
+    color: #003f88;
+    line-height: 1.2;
+}
+
+.sidebar-brand small {
+    font-size: 11px;
+    margin: 0 0 0 -10px;
+    color: #003366;
+}
+
+/* ================= HOVER EFFECT ================= */
+.sidebar-brand:hover {
+    transform: translateY(-2px) translateX(4px); /* ngambang dikit + maju */
+    box-shadow: 10px 18px 32px rgba(0,0,0,.28);
+}
+
+
+    /* ===============================
+      NAVBAR BBWS THEME
+    ================================ */
+    /* Navbar */
+    #layout-navbar {
+        border-radius: 12px;
+        position: relative;
+        z-index: 1100;
+    }
+
+    /* Search */
+    #layout-navbar .form-control {
+        height: 40px;
+        font-size: 14px;
+    }
+
+    /* Dropdown hover */
+    .dropdown-menu .dropdown-item:hover {
+        background-color: rgba(30, 111, 217, 0.08);
+    }
+
+    /* Avatar */
+    .avatar img {
+        object-fit: cover;
+    }
+
+
+    /* ===============================
+      FOOTER BBWS STYLE
+    ================================ */
+    .content-footer {
+        background: #f8f9fc !important;
+        border-top: 4px solid #003f88;
+    }
+
+    /* teks utama */
+    .content-footer strong {
+        color: #003f88 !important;
+    }
+
+    /* subtext */
+    .content-footer .text-secondary {
+        color: #f4b000 !important;
+        font-weight: 600;
+    }
+
+    /* info kanan */
+    .content-footer .text-muted {
+        color: #003f88 !important;
+    }
+
+        /* Hilangkan efek active sidebar Sneat */
+    .menu-item.active > .menu-link {
+        background-color: transparent !important;
+        color: inherit !important;
+    }
+
+    .menu-item.active > .menu-link .menu-icon {
+        color: inherit !important;
+    }
+
+    /* Hilangkan indicator garis */
+    .menu-item.active::before {
+        display: none !important;
+    }
+
+    /* ===============================
+   PAGE INDEX PEGAWAI
+================================ */
+.table-hover tbody tr:hover {
+    background-color: #f5f8fc;
+}
+
+.card-header {
+    min-height: 56px;
+}
+
+h4.text-primary {
+    color: #003f88 !important;
+}
+
+
+
+    /* ===============================
+   KEGIATAN DETAIL
+================================ */
+
+/* HEADER */
+.kegiatan-header {
+    border-left: 6px solid #ffd24d;
+    background: rgba(30, 111, 217, 0.06);
+}
+
+.kegiatan-title {
+    color: #003f88;
+}
+
+/* META INFO */
+.kegiatan-meta span {
+    color: #555;
+    font-size: 0.95rem;
+}
+
+.kegiatan-meta i {
+    color: #003f88;
+    margin-right: 4px;
+}
+
+/* DOKUMENTASI HEADER */
+.kegiatan-doc-header {
+    background: #f5f9ff;
+    color: #003f88;
+}
+
+/* CARD DOKUMENTASI */
+.dokumentasi-card {
+    border: 1px solid #e5ecf6;
+    transition: all 0.25s ease;
+}
+
+.dokumentasi-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* IMAGE */
+.dokumentasi-img {
+    height: 180px;
+    object-fit: cover;
+}
+
+/* BADGE PLATFORM */
+.badge-platform {
+    background-color: #003f88;
+    color: #fff;
+}
+
+/* BUTTON */
+.dokumentasi-card .btn-outline-primary {
+    border-color: #003f88;
+    color: #003f88;
+}
+
+.dokumentasi-card .btn-outline-primary:hover {
+    background-color: #003f88;
+    color: #fff;
+}
+
+.preview-foto {
+    transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.preview-foto:hover {
+    transform: scale(1.03);
+    opacity: 0.9;
+}
+
+/* ===============================
+   PAGE INDEX KEGIATAN
+================================ */
+.page-title h4 {
+    color: #003f88;
+}
+
+.page-title i {
+    margin-right: 6px;
+}
+
+/* ===============================
+   FILTER PANEL
+================================ */
+.filter-panel {
+    background: rgba(30, 111, 217, 0.05);
+    border-left: 5px solid #ffd24d;
+}
+
+/* ===============================
+   ACCORDION PEGAWAI
+================================ */
+.pegawai-item {
+    border: 1px solid #e5ecf6;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.pegawai-header {
+    background: #f5f9ff;
+    font-weight: 600;
+    color: #003f88;
+}
+
+.pegawai-header:not(.collapsed) {
+    background: #1e6fd9;
+    color: #fff;
+}
+
+.pegawai-header i {
+    margin-right: 6px;
+}
+
+/* badge */
+.badge-kegiatan {
+    background-color: #ffd24d;
+    color: #003f88;
+}
+
+/* ===============================
+   TABLE
+================================ */
+.kegiatan-table thead {
+    background: #f0f6ff;
+}
+
+.kegiatan-table th {
+    color: #003f88;
+    font-weight: 600;
+}
+
+.kegiatan-table tbody tr:hover {
+    background: rgba(30, 111, 217, 0.05);
+}
+
+/* ===============================
+   PRIMARY BUTTON (ADMIN THEME)
+================================ */
+.btn.btn-primary-custom {
+    background-color: #1e6fd9 !important;
+    border-color: #1e6fd9 !important;
+    color: #ffffff !important;
+    font-weight: 600;
+}
+
+.btn.btn-primary-custom:hover {
+    background-color: #1558b0 !important;
+    border-color: #1558b0 !important;
+    color: #ffffff !important;
+}
+
+.btn.btn-primary-custom:focus,
+.btn.btn-primary-custom:active {
+    box-shadow: 0 0 0 0.2rem rgba(30, 111, 217, 0.35) !important;
+}
